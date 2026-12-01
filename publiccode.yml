@@ -1,8 +1,8 @@
 publiccodeYmlVersion: 0.4.0
 name: jme-mcp-example
 applicationSuite: jEAP
-softwareVersion: 1.12.0
-releaseDate: 2026-11-27
+softwareVersion: 1.13.0
+releaseDate: 2026-12-01
 url: "https://github.com/jme-admin-ch/jme-mcp-example.git"
 landingURL: "https://github.com/jme-admin-ch"
 platforms:
