@@ -1,7 +1,6 @@
 HELP.md
 target/
 *.class
-!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**
 !**/src/test/**
 *.versionsBackup
@@ -26,3 +25,7 @@ target/
 ### Other ###
 .vscode/
 .DS_Store
+
+# Maven wrapper: only-script, no jar, no mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+mvnw.cmd
